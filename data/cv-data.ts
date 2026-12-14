@@ -1,9 +1,9 @@
 export const personalInfo = {
   name: "Mayeul de Charentenay",
-  tagline: "Builder IA · Data Product Owner",
-  subtitle: "Data PO IA chez Orange · Co-fondateur IA-Opti · ESSEC BBA Global",
+  tagline: "Product Owner IA · Évaluation GenAI et déploiement métier",
+  subtitle: "Data PO IA chez Orange · Implémentation IA indépendante · ESSEC Global BBA",
   pitch:
-    "Alternant Data Product Owner IA chez Orange Business et co-fondateur d'IA-Opti, cabinet d'implémentation IA pour PME sélectionné par ESSEC Ventures. Je conçois et déploie des solutions IA en production. Disponible en CDI à Paris en janvier 2027.",
+    "Data Product Owner IA en alternance chez Orange : évaluation de LLM sur des cas B2B et acculturation de plus de 300 collaborateurs. En indépendant, je cadre et déploie des outils IA avec les équipes métier et IT.",
   email: "mayeuldecharentenay@gmail.com",
   linkedin: "https://www.linkedin.com/in/mayeul-de-charentenay/",
   photo: "/photo-mayeul.jpg",
@@ -24,16 +24,38 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: "Outil IA de préparation RDV commerciaux",
-    company: "Grand groupe télécom",
+    title: "Évaluation de LLM sur des usages B2B",
+    company: "Orange",
     description:
-      "Outil IA générant des fiches de préparation RDV personnalisées pour la force de vente.",
+      "Critères d'évaluation des réponses de LLM tirés des besoins commerciaux B2B, comparaison et recommandations à la direction.",
     longDescription:
-      "Outil IA déployé auprès de 3 000+ commerciaux terrain. Génère des fiches de préparation RDV personnalisées avec : mails contextualisés par secteur d'activité, résumé de l'activité client (CRM), veille sectorielle automatique, et contexte réseaux sociaux. Alimenté par des données CRM Salesforce, des API d'enrichissement (Pappers), et un LLM interne + GPT-4.1 pour la génération. Pipeline orchestré sur Dataiku avec logs BigQuery.",
-    tags: ["Dataiku", "LLM", "API REST", "Python", "BigQuery"],
-    metric: "3 000+ commerciaux équipés",
+      "Traduction des besoins des équipes commerciales B2B en critères permettant de juger les réponses de LLM, comparaison des résultats et présentation de recommandations à la direction. En parallèle, formations et acculturation de plus de 300 collaborateurs à Live Intelligence, l'outil IA interne d'Orange, à partir d'usages concrets dans leur travail. Les détails des travaux internes ne sont pas publiés.",
+    tags: ["Évaluation LLM", "GenAI", "Product Ownership", "Acculturation"],
+    metric: "Plus de 300 collaborateurs accompagnés",
     gradient: "from-blue-500/20 to-cyan-500/20",
     emoji: "🤖",
+  },
+  {
+    title: "Aide à la réponse aux appels d'offres",
+    company: "TBES · Mission indépendante",
+    description:
+      "Outil qui retrouve des références de prix, les exporte dans Excel et laisse la validation à l'humain.",
+    longDescription:
+      "Entretiens avec les équipes métier et IT, démonstrations de prototypes, puis choix des priorités du pilote à partir des retours des utilisateurs. Livraison d'un outil d'aide à la réponse aux appels d'offres : recherche de références de prix, export Excel et validation humaine. Le code et les données du client restent privés.",
+    tags: ["Cadrage métier", "Prototypage", "IA", "Excel"],
+    gradient: "from-violet-500/20 to-fuchsia-500/20",
+    emoji: "📑",
+  },
+  {
+    title: "Un point d'accès Claude pour deux CRM",
+    company: "TBES · Mission indépendante",
+    description:
+      "Connecteur Claude pour le CRM commercial et le CRM des appels d'offres, dans les permissions existantes.",
+    longDescription:
+      "Déploiement d'un connecteur Claude pour deux CRM, commercial et appels d'offres : chaque salarié n'accède qu'à ce que ses permissions existantes lui ouvrent. Démonstration aux équipes et guide de prise en main. Le code et les données du client restent privés.",
+    tags: ["Claude", "MCP", "CRM", "Permissions"],
+    gradient: "from-indigo-500/20 to-blue-500/20",
+    emoji: "🔌",
   },
   {
     title: "Système IA local pour PME",
@@ -41,36 +63,22 @@ export const projects: Project[] = [
     description:
       "Infrastructure IA clé en main déployable sur Mac Mini avec 6 modules métier.",
     longDescription:
-      "Système IA complet déployable sur Mac Mini ou mini-PC chez un client PME. Architecture Docker Compose : N8N (orchestration de workflows), Ollama (LLM local Mistral/Qwen), Qdrant (base vectorielle), PostgreSQL. Frontend Next.js avec interface chat RAG, pilotage des automatisations, et dashboard KPIs. 6 modules : RAG documentaire, chatbot site web, OCR factures, CRM/RDV, automatisation SMS, SEO/GEO. Tout tourne en local — pas de dépendance cloud.",
-    tags: ["N8N", "Ollama", "Qdrant", "Docker", "Next.js", "PostgreSQL"],
-    metric: "6 modules métier opérationnels",
+      "Système IA déployable sur Mac Mini ou mini-PC chez un client PME. Architecture Docker Compose : n8n (orchestration de workflows), Ollama (LLM local Mistral/Qwen), Qdrant (base vectorielle), PostgreSQL. Frontend Next.js avec interface chat RAG, pilotage des automatisations et tableau de bord. 6 modules : RAG documentaire, chatbot site web, OCR factures, CRM/RDV, automatisation SMS, SEO/GEO.",
+    tags: ["n8n", "Ollama", "Qdrant", "Docker", "Next.js", "PostgreSQL"],
+    metric: "6 modules métier",
     gradient: "from-emerald-500/20 to-teal-500/20",
     emoji: "⚙️",
     demo: "/projects/box-demo.gif",
   },
   {
-    title: "Site web Restaurant du Golf",
-    company: "Projet client",
-    description:
-      "Site complet pour un restaurant gastronomique : réservation, carte, administration.",
-    longDescription:
-      "Site web complet pour Le Green, restaurant gastronomique au golf de Vichy. Fonctionnalités : réservation en ligne, carte interactive du menu, interface d'administration pour le restaurateur, authentification Supabase, design responsive. Stack moderne React + TypeScript + Tailwind, déployé sur Vercel avec CI/CD automatique.",
-    tags: ["React", "TypeScript", "Tailwind", "Supabase", "Vite"],
-    metric: "En production",
-    gradient: "from-orange-500/20 to-amber-500/20",
-    emoji: "🍽️",
-    url: "https://restaurantdugolf-legreen.vercel.app",
-    demo: "/projects/restaurant-demo.gif",
-  },
-  {
     title: "Réseau social interne d'équipe",
-    company: "Grand groupe télécom",
+    company: "Orange",
     description:
       "Plateforme pour connecter les collaborateurs : profils, compétences, carte collaborative.",
     longDescription:
       "Hub digital interne pour une équipe IA. Permet aux collaborateurs de partager leur profil (rôle, compétences, bio), de rechercher des experts par compétence, et de contribuer à une carte collaborative des restaurants à proximité avec géolocalisation Leaflet.js + OpenStreetMap. Construit en JavaScript vanilla pour une intégration légère sans dépendances lourdes.",
     tags: ["JavaScript", "Leaflet.js", "OpenStreetMap", "CSS Grid"],
-    metric: "Déployé en interne",
+    metric: "Projet interne",
     gradient: "from-red-500/20 to-orange-500/20",
     emoji: "👥",
     demo: "/projects/entrenoo-demo.gif",
@@ -102,40 +110,47 @@ export interface Experience {
 export const experiences: Experience[] = [
   {
     role: "Data Product Owner IA",
-    company: "Orange Business",
-    period: "Sep 2025 — Déc 2026",
+    company: "Orange",
+    period: "Sept 2025 — Déc 2026",
     description:
-      "Conception et optimisation de solutions IA pour les équipes commerciales B2B (génération d'emails de prospection, outils d'aide à la vente). Évaluation comparative de LLMs sur cas d'usage commerciaux, restitution en CODIR. Animation d'une communauté interne IA et organisation d'ateliers d'acculturation pour 50+ collaborateurs. Pilotage qualité des données et conformité des réponses générées par l'IA.",
-    highlight: "Poste actuel",
+      "Formations et acculturation de plus de 300 collaborateurs à Live Intelligence, l'outil IA interne d'Orange, à partir d'usages concrets dans leur travail. Traduction des besoins commerciaux B2B en critères d'évaluation des réponses de LLM ; comparaison des résultats et présentation de recommandations à la direction.",
+    highlight: "Alternance",
   },
   {
-    role: "Co-fondateur",
-    company: "IA-Opti",
-    period: "Mai 2025 — Févr 2026",
+    role: "Implémentation IA indépendante",
+    company: "TBES",
+    period: "Mars 2026 — Présent",
     description:
-      "Cabinet d'implémentation IA dédié aux PME. Solutions IA opérationnelles en 2 à 5 semaines à prix fixe : qualification de leads, chatbots, dashboards automatisés, génération documentaire, automatisation CRM. Audit des processus métier et identification des gains de productivité par l'IA. Formation des équipes et création de playbooks IA par poste (prompts, workflows, bonnes pratiques).",
-    highlight: "ESSEC Ventures",
+      "Entretiens métier et IT, démonstrations de prototypes et choix des priorités du pilote à partir des retours utilisateurs. Livraison d'un outil d'aide à la réponse aux appels d'offres (recherche de références de prix, export Excel, validation humaine). Déploiement d'un connecteur Claude pour deux CRM, avec des accès selon les permissions existantes, une démonstration et un guide de prise en main.",
+    highlight: "Mission en cours",
   },
   {
-    role: "Stage Assistant Gestion Privée",
+    role: "Assistant gestion privée",
     company: "DNCA Finance",
     period: "Déc 2024 — Mars 2025",
     description:
-      "Mises à jour KYC et conformité réglementaire des dossiers clients HNW, ouvertures et clôtures de comptes en middle-office. Préparation des rendez-vous gérants, maintien et enrichissement des outils CRM.",
+      "Mise à jour des dossiers KYC et CRM, suivi administratif des comptes et préparation des rendez-vous clients, avec attention à la qualité des données.",
   },
   {
     role: "Responsable Communication",
     company: "BDE Global BBA ESSEC (RNK)",
     period: "Janv 2024 — Janv 2025",
     description:
-      "Pilotage de la stratégie de communication (identité visuelle, supports print et digitaux, réseaux sociaux). Création et lancement d'une application web utilisée par 800+ étudiants (gestion d'événements, vie associative). Montée en compétences autonome After Effects et Premiere Pro en 2 mois.",
+      "Pilotage de la stratégie de communication (identité visuelle, supports print et digitaux, réseaux sociaux). Conception et lancement d'une application web événementielle utilisée par plus de 800 étudiants lors d'un événement. Montée en compétences autonome sur After Effects et Premiere Pro en 2 mois.",
   },
   {
-    role: "BBA Global",
-    company: "ESSEC Business School",
-    period: "2022 — 2026",
+    role: "Assistant commercial stagiaire",
+    company: "Haxoneo",
+    period: "Juin — Août 2023",
     description:
-      "Programme Grande École à Cergy. Mobilité intercampus au Maroc (jan – avr 2024). Échange au Japon (mars – août 2025).",
+      "Recherche et qualification de prospects sur les sites d'entreprises et par phoning ; enrichissement des fiches Pipedrive pour la prospection et le suivi commercial.",
+  },
+  {
+    role: "Global BBA",
+    company: "ESSEC Business School",
+    period: "2022 — Présent",
+    description:
+      "Programme Grande École à Cergy. Mobilité intercampus au Maroc (janv – avr 2024). Échange au Japon (mars – août 2025).",
   },
 ];
 
@@ -151,6 +166,8 @@ export const skillCategories: SkillCategory[] = [
     emoji: "🧠",
     skills: [
       "Claude API",
+      "Claude Code",
+      "Codex",
       "OpenAI",
       "Ollama",
       "Prompt Engineering",
