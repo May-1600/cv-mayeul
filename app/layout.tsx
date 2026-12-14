@@ -11,20 +11,20 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Mayeul de Charentenay — Data Product Owner IA",
   description:
-    "Data PO IA chez Orange Business · Co-fondateur IA-Opti (ESSEC Ventures) · ESSEC BBA. 5 projets IA en prod. Disponible CDI Paris janvier 2027.",
+    "Data PO IA chez Orange · Évaluation GenAI et déploiement métier · ESSEC Global BBA. Disponible en CDI à Paris dès le 2 janvier 2027.",
   openGraph: {
-    title: "Mayeul de Charentenay — Builder IA & Data Product Owner",
+    title: "Mayeul de Charentenay — Product Owner IA",
     description:
-      "Alternant Data PO IA chez Orange Business et co-fondateur d'IA-Opti (sélectionné ESSEC Ventures). 5 projets IA en production. Disponible CDI Paris en janvier 2027.",
+      "Data Product Owner IA en alternance chez Orange, implémentation IA en indépendant. Disponible en CDI à Paris dès le 2 janvier 2027.",
     type: "website",
     locale: "fr_FR",
     images: [{ url: "/photo-mayeul.jpg", width: 400, height: 400, alt: "Mayeul de Charentenay" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mayeul de Charentenay — Builder IA",
+    title: "Mayeul de Charentenay — Product Owner IA",
     description:
-      "Data PO IA chez Orange · Co-fondateur IA-Opti · Disponible CDI Paris janvier 2027.",
+      "Data PO IA chez Orange · Disponible en CDI à Paris dès le 2 janvier 2027.",
     images: ["/photo-mayeul.jpg"],
   },
 };
